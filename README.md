@@ -1,7 +1,7 @@
 
 # AIMSTOCK
 
-> **Application d’aide à la décision pour le réassort et la gestion prédictive des stocks** — UI **Streamlit**, traitement **Python**, prévisions **Prophet/Croston**, détection d’anomalies **IsolationForest**, recommandations d’inventaire (SS, PC, Qreco) et exports (CSV, PDF, Excel). citeturn6search1
+> **Application d’aide à la décision pour le réassort et la gestion prédictive des stocks** — UI **Streamlit**, traitement **Python**, prévisions **Prophet/Croston**, détection d’anomalies **IsolationForest**, recommandations d’inventaire (SS, PC, Qreco) et exports (CSV, PDF, Excel). 
 
 
 
